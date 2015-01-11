@@ -7,9 +7,7 @@ https://www.behance.net/gallery/22038251/Radio-Caraibes-FM
 https://jira.atlassian.com/browse/CONF-35904
 https://jira.atlassian.com/browse/CONF-35905
 http://www.wattpad.com/myworks/28432064-radio-caraibes-fm
-https://www.gcx.org/robertocarlos/2015/01/09/radio-caraibes-reported-
-
-09012015/
+https://www.gcx.org/robertocarlos/2015/01/09/radio-caraibes-reported-09012015/
 http://kreepykastle.com/thedungeon/groups/radio-caraibes-fm-en-direct/
 http://patch.com/pennsylvania/radnor/radio-caraibes-fm-0
 https://storify.com/stevenowen/radio-caraibes-fm-report
